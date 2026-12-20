@@ -1,30 +1,39 @@
-# Tuple in Python: Check Element Existence
+# Classes and Objects in Python: Area of a Circle
 
 ## 🎯 Aim
-To write a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
+To write a Python program using classes and objects to calculate the **area of a circle** from a given radius.
 
 ## 🧠 Algorithm
-1. Define a tuple `x` with some letters and numbers.
-2. Use the `in` operator to check if the string `'n'` exists within the tuple.
-3. Use the `in` operator to check if the integer `8` exists within the tuple.
-4. Print the results.
+1. Define a class named `Circle` with an `__init__` method that accepts `radius` and stores it as an instance attribute.
+2. Add a method `area()` inside the `Circle` class to compute $\pi r^2$ (using `math.pi` or `3.14`).
+3. Read the radius from the user and convert it to a floating-point number.
+4. Create an object (instance) of `Circle` with the given radius.
+5. Call `area()` on the object and print the calculated area.
 
 ## 🧾 Program
 ```python
-x = ('p', 'y', 't', 'h', 'o', 'n', 4, 8, 12)
+import math
 
-has_n = 'n' in x
-has_8 = 8 in x
 
-print("Contains 'n':", has_n)
-print("Contains 8:", has_8)
+class Circle:
+    def __init__(self, radius):
+        self.radius = radius
+
+    def area(self):
+        return math.pi * (self.radius ** 2)
+
+
+radius = float(input("Enter the radius of the circle: "))
+circle = Circle(radius)
+
+print(f"Area of the circle: {circle.area():.2f}")
 ```
 
 ## Output
 ```text
-Contains 'n': True
-Contains 8: True
+Enter the radius of the circle: 5
+Area of the circle: 78.54
 ```
 
 ## Result
-The Python program successfully checks for the existence of `'n'` and `8` in the tuple `x` using the `in` membership operator.
+The Python program successfully calculates the area of a circle using a `Circle` class and object.
