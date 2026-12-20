@@ -10,9 +10,18 @@ To write a Python program that handles an **IndexError** when trying to access a
    - In the `except` block, catch the error and print a custom message `"You're out of list range"`.
 3. Print the result based on whether the index access succeeds or fails.
 
-## 🧾 Program
-Add code here
+## 📘 Program
+```python  
+list1 = [10, 20, 30, 40]  
 
-## Output
-
-## Result
+try:  
+    print(list1[5])  
+    print("Index access successful.")  
+except IndexError:  
+    print("You're out of list range")
+```
+##Output
+rust
+You're out of list range
+##Result
+The program handles the IndexError raised by accessing an out-of-range index, and prints a custom message instead of crashing.
