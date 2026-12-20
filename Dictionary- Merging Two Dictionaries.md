@@ -1,18 +1,29 @@
-## Dictionary Operations in Python: Merging Two Dictionaries
+# 📘 Dictionaries in Python: Merge Two Dictionaries
 
 ## 🎯 Aim
-To write a Python program that merges **two dictionaries** and combines their key-value pairs.
+To write a Python program that merges two dictionaries into a single dictionary and prints the resulting combined dictionary.
 
 ## 🧠 Algorithm
-1. Define two dictionaries `dict1` and `dict2` with some key-value pairs.
-2. Define a function `merge()` that merges the two dictionaries using the `**` unpacking operator.
-   - The merged result will combine keys from both dictionaries. If a key exists in both, the value from `dict2` will overwrite that from `dict1`.
-3. Call the `merge()` function and print the merged dictionary.
+1. Define the first dictionary `dict1` with key-value pairs.
+2. Define the second dictionary `dict2` with key-value pairs.
+3. Merge `dict1` and `dict2` using the dictionary unpacking/union operator (`{**dict1, **dict2}` or `dict1 | dict2`).
+4. Store the merged result in a variable `merged_dict`.
+5. Print the merged dictionary.
 
-## 🧾 Program
+## 💻 Program
+```python
+dict1 = {"a": 1, "b": 2}
+dict2 = {"c": 3, "d": 4}
 
-Add code here
+merged_dict = {**dict1, **dict2}
+
+print("Merged dictionary:", merged_dict)
+```
 
 ## Output
+```text
+Merged dictionary: {'a': 1, 'b': 2, 'c': 3, 'd': 4}
+```
 
 ## Result
+The Python program successfully merges two dictionaries into a single dictionary and displays the result.
