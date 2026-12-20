@@ -1,35 +1,37 @@
-# 📘 Dictionaries in Python: Key Existence Check
+# 📘 Dictionaries in Python: Sort a Dictionary by Keys and Values
 
 ## 🎯 Aim
-To write a Python program that checks whether a given key exists in a dictionary.
+To write a Python program that sorts a dictionary **by keys** and **by values** (in ascending order) and displays both sorted dictionaries.
 
 ## 🧠 Algorithm
-1. Define a dictionary `person` with key-value pairs (e.g., `name`, `age`, `city`).
-2. Read the key to search for from the user (or use a predefined key).
-3. Use the `in` operator to check if the key exists in the dictionary.
-4. Print a message indicating whether the key is present or not.
+1. Define a dictionary `scores` with key-value pairs.
+2. Sort the dictionary by keys using `sorted(scores.items())` and convert it back to a dictionary with `dict()`.
+3. Sort the dictionary by values using `sorted(scores.items(), key=lambda item: item[1])` and convert it back to a dictionary with `dict()`.
+4. Print the original dictionary, the key-sorted dictionary, and the value-sorted dictionary.
 
 ## 💻 Program
 ```python
-person = {
-    "name": "Santhosh",
-    "age": 18,
-    "city": "Chennai",
+scores = {
+    "math": 92,
+    "science": 85,
+    "english": 95,
+    "history": 78,
 }
 
-key = input("Enter the key to check: ")
+sorted_by_keys = dict(sorted(scores.items()))
+sorted_by_values = dict(sorted(scores.items(), key=lambda item: item[1]))
 
-if key in person:
-    print(f"Key '{key}' exists with value: {person[key]}")
-else:
-    print(f"Key '{key}' does not exist in the dictionary.")
+print("Original dictionary:", scores)
+print("Sorted by keys:", sorted_by_keys)
+print("Sorted by values:", sorted_by_values)
 ```
 
 ## Output
 ```text
-Enter the key to check: city
-Key 'city' exists with value: Chennai
+Original dictionary: {'math': 92, 'science': 85, 'english': 95, 'history': 78}
+Sorted by keys: {'english': 95, 'history': 78, 'math': 92, 'science': 85}
+Sorted by values: {'history': 78, 'science': 85, 'math': 92, 'english': 95}
 ```
 
 ## Result
-The Python program successfully checks for key existence in a dictionary using the `in` membership operator.
+The Python program successfully sorts a dictionary by both keys and values using `sorted()` and prints the resulting dictionaries.
