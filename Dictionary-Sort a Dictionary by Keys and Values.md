@@ -1,38 +1,35 @@
-# 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
-
-This Python program demonstrates how to sort a dictionary:
-- Alphabetically by keys
-- Alphabetically by values
-
----
+# 📘 Dictionaries in Python: Key Existence Check
 
 ## 🎯 Aim
-
-To write a Python program that sorts a dictionary's:
-- Keys in alphabetical order
-- Values in alphabetical order
-
----
+To write a Python program that checks whether a given key exists in a dictionary.
 
 ## 🧠 Algorithm
+1. Define a dictionary `person` with key-value pairs (e.g., `name`, `age`, `city`).
+2. Read the key to search for from the user (or use a predefined key).
+3. Use the `in` operator to check if the key exists in the dictionary.
+4. Print a message indicating whether the key is present or not.
 
-1. **Start the program.**
-2. **Define** a dictionary with key-value pairs.
-3. **Sort by Keys**:
-   - Use `sorted(dictionary.items())`
-   - Convert the result to a dictionary using `dict()`
-4. **Sort by Values**:
-   - Use `sorted(dictionary.items(), key=lambda item: item[1])`
-   - Convert the result to a dictionary using `dict()`
-5. **Display** the original and sorted dictionaries.
-6. **End the program.**
+## 💻 Program
+```python
+person = {
+    "name": "Santhosh",
+    "age": 18,
+    "city": "Chennai",
+}
 
----
+key = input("Enter the key to check: ")
 
-## 🧪Program
-Add Code here
+if key in person:
+    print(f"Key '{key}' exists with value: {person[key]}")
+else:
+    print(f"Key '{key}' does not exist in the dictionary.")
+```
 
-## Sample Output
+## Output
+```text
+Enter the key to check: city
+Key 'city' exists with value: Chennai
+```
 
 ## Result
-
+The Python program successfully checks for key existence in a dictionary using the `in` membership operator.
